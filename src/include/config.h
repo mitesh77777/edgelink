@@ -4,8 +4,8 @@
 // settings have a single home. These are compile-time defaults: the firmware
 // does not change them at runtime.
 //
-// The serial strings in this file are part of the automated simulation
-// contract (see test/*.scenario.yaml). Keep them stable.
+// The serial identifier and MQTT topics in this file are part of the
+// automated simulation contract (see test/*.scenario.yaml). Keep them stable.
 #pragma once
 
 #include <Arduino.h>
