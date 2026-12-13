@@ -1,4 +1,4 @@
-#include "modbus_rtu.h"
+#include "communication/modbus_rtu.h"
 
 uint16_t modbusCrc16(const uint8_t *buf, size_t len) {
   uint16_t crc = 0xFFFF;
