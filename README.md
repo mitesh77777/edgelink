@@ -215,7 +215,9 @@ is 14820 W, which is 260.0 × 60.0 × 0.95.*
 screen, and the status line reports `MTR DOWN` with the error count.*
 
 All three images were captured headlessly from the simulator with
-`wokwi-cli --screenshot-part oled`.
+`wokwi-cli --screenshot-part oled`. The Wokwi CLI can only capture parts that
+have a framebuffer, so the demonstration images are OLED captures; the circuit
+layout is described in [docs/simulation.md](docs/simulation.md).
 
 ## Error handling and recovery
 
@@ -316,6 +318,8 @@ QUEUE DROP dropped=<n>
 | Check | Result |
 |---|---|
 | `pio run` | SUCCESS — RAM 13.8% (45,080 B), flash 21.5% (717,041 B) |
+| `wokwi-cli chip compile` | SUCCESS — 67.2 KB WASM |
+| `wokwi-cli lint` | 1 info: the ESP32-S3 board type is undocumented (pre-existing) |
 | `meter-poll` scenario | passed |
 | `fault-injection` scenario | passed |
 | `mqtt-publish` scenario | passed |
