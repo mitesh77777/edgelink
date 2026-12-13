@@ -11,7 +11,7 @@ published by Rohit R. Nalbuga (GitHub: ADuetrohit):
 
 The upstream project contributed the initial firmware structure, the
 hand-written Modbus RTU master, the custom Wokwi energy-meter chip, the
-headless simulation scenarios and the CI workflow. That authorship is
+headless simulation scenarios. That authorship is
 preserved in the files that still carry it.
 
 Licensing status of the upstream work

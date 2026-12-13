@@ -5,7 +5,7 @@
 // exception responses, and a response turnaround delay.
 //
 // The faultMode attribute injects failures so the gateway's retry and
-// timeout paths can be exercised in CI:
+// timeout paths can be exercised in simulation:
 //   0 = healthy
 //   1 = silent (meter does not answer -> master must time out and retry)
 //   2 = corrupted CRC on the reply -> master must reject the frame
