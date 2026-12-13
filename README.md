@@ -84,6 +84,7 @@ More detail: [docs/architecture.md](docs/architecture.md).
 ```
 .
 ├── .github/workflows/ci.yml
+├── .gitattributes
 ├── chips/
 │   ├── energy-meter.chip.c
 │   └── energy-meter.chip.json
