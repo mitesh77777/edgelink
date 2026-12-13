@@ -7,14 +7,14 @@
       "type": "board-esp32-s3-devkitc-1",
       "id": "esp",
       "top": 0,
-      "left": 320,
+      "left": 340,
       "attrs": {}
     },
     {
       "type": "chip-energy-meter",
       "id": "meter",
-      "top": 20,
-      "left": 160,
+      "top": 40,
+      "left": 40,
       "attrs": {
         "voltage": "230",
         "current": "52",
@@ -25,22 +25,22 @@
     {
       "type": "board-ssd1306",
       "id": "oled",
-      "top": 190,
-      "left": 0,
+      "top": 330,
+      "left": 40,
       "attrs": { "i2cAddress": "0x3c" }
     },
     {
       "type": "wokwi-resistor",
       "id": "r1",
-      "top": 40,
-      "left": 470,
+      "top": 60,
+      "left": 660,
       "attrs": { "value": "220" }
     },
     {
       "type": "wokwi-led",
       "id": "led1",
-      "top": 40,
-      "left": 560,
+      "top": 60,
+      "left": 730,
       "attrs": { "color": "green" }
     }
   ],
