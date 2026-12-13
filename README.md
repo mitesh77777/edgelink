@@ -215,19 +215,7 @@ on the OLED.
 Limitations: one meter and one fixed register block; plain MQTT without TLS; no
 persistent telemetry storage; compile-time configuration only.
 
-## Upstream attribution
-
-EdgeLink is based on the Modbus RTU → MQTT gateway published by Rohit R.
-Nalbuga (GitHub: [ADuetrohit](https://github.com/ADuetrohit)):
-
-<https://github.com/ADuetrohit/modbus-mqtt-gateway>
-
-The upstream project provided the initial firmware, the hand-written Modbus RTU
-master, the custom Wokwi energy-meter chip and the simulation scenarios. The
-upstream repository does not declare a license; see [NOTICE](NOTICE) for
-provenance and third-party licensing.
-
-Changes in this repository:
+## Project improvements
 
 - Split `main.cpp` into `gateway/`, `meter/`, `communication/`, `display/` and
   `include/` modules; `main.cpp` is now only the entry point.
@@ -237,3 +225,5 @@ Changes in this repository:
   status.
 - Rearranged the Wokwi circuit for a cleaner layout.
 - Rewrote the README.
+
+See [NOTICE](NOTICE) for provenance and third-party licensing information.
